@@ -22,7 +22,7 @@ jobs:
         # Graviton) get a prebuilt wheel instead of compiling from the sdist.
         # macos-latest = arm64 (Apple Silicon); macos-13 (Intel) dropped —
         # scarce runners. Add "{ os: macos-13, target: x86_64 }" for Intel Macs.
-        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
         platform:
           - { os: ubuntu-latest, target: x86_64 }
           - { os: ubuntu-latest, target: aarch64 }

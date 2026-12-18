@@ -12,7 +12,7 @@ virtualenv.
 ## Prerequisites
 
 - A [Rust toolchain](https://rustup.rs/) (`rustup`)
-- Python 3.9 – 3.14
+- Python 3.9 – 3.15
 - A local **PostgreSQL** for the Postgres tests and a local **MySQL** for the MySQL tests
   (the SQLite tests are self-contained)
 
@@ -37,7 +37,7 @@ make bench      # cross-ORM benchmark (see benchmarks/)
 
 !!! warning "Both must be green before a PR"
     Pull requests are expected to pass **`make lint`** (ruff + ty clean) and **`make cov`**
-    (100% statement *and* branch coverage). CI runs the same checks on Python 3.12–3.14
+    (100% statement *and* branch coverage). CI runs the same checks on Python 3.12–3.15
     against PostgreSQL, MySQL, MariaDB and SQLite.
 
 ## Project layout
